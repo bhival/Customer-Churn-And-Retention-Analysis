@@ -18,9 +18,19 @@ A subscription app can gain active users and still lose paying customers. This p
 
 ## Dashboard preview
 
-[![Customer-Churn-And-Retention-Analysis Tableau dashboard preview](Tableau/Dashboard_Image.png)](Tableau/Dashboard_Image.png)
+### Retention Overview
 
-Click the image for the full-size preview or open the packaged workbook from the [Tableau folder](Tableau/).
+[![Retention Overview dashboard](Tableau/Retention%20Overview.png)](Tableau/Retention%20Overview.png)
+
+### Onboarding & Engagement
+
+[![Onboarding & Engagement dashboard](Tableau/Onboarding%20%26%20Engagement.png)](Tableau/Onboarding%20%26%20Engagement.png)
+
+### Subscriptions & Revenue
+
+[![Subscriptions & Revenue dashboard](Tableau/Subscriptions%20%26%20Revenue.png)](Tableau/Subscriptions%20%26%20Revenue.png)
+
+[Open the packaged Tableau workbook](Tableau/Customer%20Churn%20%26%20Retention%20Analysis.twbx)
 
 | Dashboard | What you can explore |
 |---|---|
